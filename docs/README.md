@@ -32,3 +32,5 @@ Two realistic takeaways from hardware bring-up:
 
 ## Tools & Hardware
 SolidWorks · KiCad · Maple · MATLAB · C · Python (`Tkinter`, `Matplotlib`, `PySerial`) · TI Tiva C (`TM4C123GH6PM`) · MSP430 · DC Gearmotors + Encoders
+## Demo Video
+[Watch the 3-DOF RRR Robotic Arm Bench Test on YouTube](https://youtube.com/shorts/u5jnPanUzoo)
